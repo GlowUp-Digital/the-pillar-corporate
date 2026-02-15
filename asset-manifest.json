@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/the-pillar-corporate/static/css/main.c9b23bcd.css",
+    "main.js": "/the-pillar-corporate/static/js/main.1190a161.js",
+    "static/js/453.a9305e21.chunk.js": "/the-pillar-corporate/static/js/453.a9305e21.chunk.js",
+    "index.html": "/the-pillar-corporate/index.html",
+    "main.c9b23bcd.css.map": "/the-pillar-corporate/static/css/main.c9b23bcd.css.map",
+    "main.1190a161.js.map": "/the-pillar-corporate/static/js/main.1190a161.js.map",
+    "453.a9305e21.chunk.js.map": "/the-pillar-corporate/static/js/453.a9305e21.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c9b23bcd.css",
+    "static/js/main.1190a161.js"
+  ]
+}
