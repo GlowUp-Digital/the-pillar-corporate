@@ -1,0 +1,39 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(47, 53, 66, 0.85); /* Slate with transparency */
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: #F1F2F6; /* Marble */
+    padding: 50px;
+    max-width: 500px;
+    text-align: center;
+    border-top: 5px solid #C2A44D; /* Gold Pillar */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.modal-content h2 {
+    color: #2F3542;
+    margin: 15px 0;
+    letter-spacing: 1px;
+}
+
+.modal-content p {
+    color: #57606f;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.highlight-text {
+    font-weight: 700;
+    color: #C2A44D; /* That nice corporate gold */
+}

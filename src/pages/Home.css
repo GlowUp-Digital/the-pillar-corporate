@@ -1,0 +1,127 @@
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    background-color: #F1F2F6; /* Polished Marble */
+    padding: 0 10%;
+    text-align: left;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-tagline {
+    color: #C2A44D; /* Muted Gold */
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.hero-title {
+    color: #2F3542; /* Slate Grey */
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.hero-description {
+    color: #1E1E1E; /* Deep Charcoal */
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    border-left: 4px solid #2F3542; /* Slate Sidebar for structure */
+    padding-left: 20px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.btn-main {
+    background-color: #2F3542; /* Slate Grey */
+    color: #F1F2F6;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #C2A44D; /* Gold on hover */
+}
+
+.btn-outline {
+    border: 2px solid #2F3542;
+    color: #2F3542;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #2F3542;
+    color: #F1F2F6;
+}
+
+.capabilities-section {
+    padding: 80px 10%;
+    background-color: #ffffff; /* Crisp white for contrast against marble */
+    text-align: center;
+}
+
+.capabilities-header {
+    margin-bottom: 60px;
+}
+
+.capabilities-header h2 {
+    color: #2F3542; /* Slate Grey */
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.capability-card {
+    background-color: #F1F2F6; /* Polished Marble */
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.capability-card:hover {
+    border-top: 5px solid #C2A44D; /* Gold accent on hover */
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.capability-icon {
+    font-size: 2rem;
+    color: #C2A44D; /* Muted Gold */
+    margin-bottom: 20px;
+}
+
+.capability-card h3 {
+    color: #2F3542; /* Slate Grey */
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.capability-card p {
+    color: #1E1E1E;
+    line-height: 1.6;
+    font-size: 1rem;
+}

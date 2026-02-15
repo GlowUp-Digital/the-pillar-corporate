@@ -1,0 +1,99 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    background-color: #F1F2F6; /* Polished Marble */
+    border-bottom: 2px solid #2F3542; /* Slate Grey Border */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #2F3542; /* Slate Grey */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1E1E1E; /* Deep Charcoal */
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #C2A44D; /* Muted Gold */
+}
+
+.nav-cta {
+    background-color: #C2A44D; /* Muted Gold */
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+}
+
+.nav-cta:hover {
+    transform: translateY(-2px);
+    background-color: #A68A3E; /* Slightly darker gold */
+}
+
+/* This highlights the link of the page you are currently viewing */
+.nav-links a.active-link {
+    color: #C2A44D !important; /* Muted Gold */
+    font-weight: 700;
+    border-bottom: 2px solid #C2A44D;
+    padding-bottom: 5px;
+}
+
+/* --- MOBILE STACKED LAYOUT --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; /* Stacks everything vertically */
+        height: auto; /* Allows the height to grow based on content */
+        padding: 20px 0;
+        gap: 20px; /* Space between logo and links */
+    }
+
+    .nav-logo {
+        font-size: 1.5rem;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+        width: 100%;
+        text-align: center;
+        padding-bottom: 10px;
+    }
+
+    .nav-links {
+        flex-direction: row; /* Links stay side-by-side */
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .nav-cta {
+        width: 80%; /* Makes the button nice and wide for thumbs */
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* Reset the body padding if you added it from the previous step */
+    body {
+        padding-bottom: 0;
+    }
+}

@@ -1,0 +1,52 @@
+.services-page {
+    background-color: #F1F2F6; /* Polished Marble */
+    min-height: 100vh;
+}
+
+.services-hero {
+    padding: 100px 10%;
+    background-color: #2F3542; /* Slate Grey Hero for contrast */
+    color: #F1F2F6;
+    text-align: center;
+}
+
+.services-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.services-list {
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.service-item {
+    background: #ffffff;
+    padding: 40px;
+    border-left: 5px solid #C2A44D; /* Gold accent pillar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service-text span {
+    font-weight: 800;
+    color: #C2A44D;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.service-text h3 {
+    color: #2F3542;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.service-text p {
+    color: #1E1E1E;
+    max-width: 700px;
+    line-height: 1.7;
+}

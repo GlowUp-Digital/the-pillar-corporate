@@ -1,0 +1,84 @@
+.footer {
+    background-color: #2F3542; /* Slate Grey */
+    color: #F1F2F6; /* Polished Marble */
+    padding: 80px 10% 40px 10%;
+    margin-top: 60px;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between; /* This pushes brand left and links right */
+    align-items: flex-start;
+    margin-bottom: 60px;
+}
+
+
+.footer-brand h2 {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #a4b0be;
+    max-width: 350px;
+    line-height: 1.6;
+}
+
+.footer-links h4 {
+    color: #C2A44D; /* Muted Gold */
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: #F1F2F6;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 0.95rem;
+}
+
+.footer-links ul li a:hover {
+    color: #C2A44D;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(241, 242, 246, 0.1);
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #a4b0be;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer-links {
+    text-align: right; /* Aligns the text and header to the right */
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Ensure the brand doesn't get squished */
+.footer-brand {
+    flex: 1;
+}

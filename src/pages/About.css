@@ -1,0 +1,78 @@
+.about-page {
+    background-color: #F1F2F6; /* Marble */
+}
+
+.about-hero {
+    height: 40vh;
+    background-color: #2F3542; /* Slate */
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.gold-tag {
+    color: #C2A44D; /* Gold */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.about-hero h1 {
+    color: #F1F2F6;
+    font-size: 3.5rem;
+}
+
+.about-content {
+    padding: 100px 10%;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.about-text h2 {
+    color: #2F3542;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.about-text p {
+    color: #1E1E1E;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.about-values {
+    background: #ffffff;
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+}
+
+.value-item {
+    margin-bottom: 30px;
+}
+
+.value-item h4 {
+    color: #C2A44D;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.value-item p {
+    font-size: 0.95rem;
+    color: #2F3542;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
